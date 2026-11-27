@@ -1,0 +1,81 @@
+{
+  "site": {
+    "name": "Toppers Batch",
+    "brand": "Heisenberg",
+    "heroA": "Toppers",
+    "heroB": "Batch",
+    "tagline": "GK · MATHEMATICS",
+    "lede": "GK aur Maths ki saari lectures ek jagah. Folder kholo, topic chuno, phir dekho, PDF lo ya quiz do."
+  },
+  "folders": [
+    {
+      "id": "gk",
+      "name": "GK",
+      "subtitle": "General Knowledge",
+      "about": "Samvaad, Polity aur Economics ki lectures.",
+      "icon": "globe",
+      "accent": "gold",
+      "mark": "GK",
+      "topics": [
+        {
+          "id": "polity",
+          "name": "Polity",
+          "lectures": [
+            {
+              "title": "Fundamental Rights - Part 1",
+              "min": 62,
+              "video": "https://example.com/video-1",
+              "pdf": "https://example.com/pdf-1",
+              "ppt": "https://example.com/ppt-1",
+              "hindi": "https://example.com/hindi-1",
+              "quiz": "https://example.com/quiz-1"
+            },
+            {
+              "title": "Fundamental Rights - Part 2",
+              "min": 58,
+              "video": "https://example.com/video-2",
+              "pdf": "https://example.com/pdf-2",
+              "quiz": "https://example.com/quiz-2"
+            }
+          ]
+        },
+        {
+          "id": "economics",
+          "name": "Economics",
+          "lectures": [
+            {
+              "title": "Budget Basics",
+              "min": 45,
+              "video": "https://example.com/video-3",
+              "pdf": "https://example.com/pdf-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Math",
+      "subtitle": "Mathematics",
+      "about": "Percentage, Ratio and Proportion, Simple Interest aur baaki topics.",
+      "icon": "calc",
+      "accent": "blue",
+      "mark": "π",
+      "topics": [
+        {
+          "id": "percentage",
+          "name": "Percentage",
+          "lectures": [
+            {
+              "title": "Percentage - Class 1",
+              "min": 70,
+              "video": "https://example.com/video-4",
+              "pdf": "https://example.com/pdf-4",
+              "quiz": "https://example.com/quiz-4"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
